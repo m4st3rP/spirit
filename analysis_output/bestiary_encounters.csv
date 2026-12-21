@@ -1,0 +1,14 @@
+enemy_id,enemy_name,enemy_grad,enemy_count,party_grad,party_win_rate,tpk_rate,first_turn_ko_rate,avg_pc_downed,avg_casualties,avg_combat_akp,avg_combat_seconds,uses_legacy_schema
+korrumpierter,Korrumpierter,2,4,3,1.0000,0.0000,1.0000,0.000,0.000,2.92,8.8,true
+kanonenfutter,Kanonenfutter,3,4,3,0.9967,0.0033,1.0000,0.423,0.020,4.98,14.9,false
+schuetze-g3,Schütze (Grad 3),3,4,3,0.9167,0.0833,1.0000,1.257,0.177,5.39,16.2,false
+nahkaempfer-g3,Nahkämpfer (Grad 3),3,3,3,0.8167,0.1833,0.9867,1.703,0.567,12.20,36.6,false
+frostschemen,Frostschemen,3,3,3,0.0500,0.9500,0.9267,3.930,1.047,17.90,53.7,true
+riesenspinne,Riesenspinne,3,2,3,1.0000,0.0000,1.0000,0.020,0.000,1.69,5.1,true
+schuetze-g4,Schütze (Grad 4),4,4,4,0.8467,0.1533,1.0000,1.647,0.233,8.00,24.0,false
+braunbaer,Braunbär,4,2,4,1.0000,0.0000,1.0000,0.013,0.000,2.05,6.2,true
+anfuehrer-g5,Anführer (Grad 5),5,1,5,1.0000,0.0000,0.9900,0.013,0.000,1.47,4.4,true
+steingolem,Steingolem,5,1,5,1.0000,0.0000,1.0000,0.000,0.000,1.62,4.9,true
+saebelteufel,Säbelteufel,5,1,5,1.0000,0.0000,0.9967,0.003,0.000,1.76,5.3,true
+feuerdrache,Feuerdrache,7,1,5,0.9967,0.0033,1.0000,0.423,0.023,2.46,7.4,true
+feuerdrache,Feuerdrache,7,1,7,1.0000,0.0000,1.0000,0.083,0.000,2.22,6.7,true

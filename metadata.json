@@ -1,0 +1,6 @@
+{
+  "name": "Spirit Engine Balance Lab",
+  "description": "Scientific balance analysis, Monte Carlo simulation suite, publication-grade plots, and empirical review for the Spirit Engine Alpha 13.2 TTRPG system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

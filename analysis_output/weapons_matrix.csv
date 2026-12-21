@@ -1,0 +1,44 @@
+id,name,category,is_ranged,is_war_weapon,damage_s,damage_b,damage_types,range_m,mag_size,reload_akp,weight_kg,price_oz,best_threshold,expected_damage,peak_dpa,sustained_dpa,burst_sustained_dpa,p_one_shot_ko,p_instant_kill,dpa_per_oz,is_pareto_optimal,dominated_by
+messer,Messer,Klingenwaffen,false,false,2,0,S,1,INF,0,0.25,2,5,5.9803,1.1961,1.1961,1.1961,0.1445,0.0000,0.5980,false,Kolben
+kurzschwert,Kurzschwert,Klingenwaffen,false,false,2,1,"S,H",1,INF,0,0.5,12.5,5,6.9329,1.3866,1.3866,1.3866,0.1445,0.0000,0.1109,false,Streithammer (2H)
+langschwert-1h,Langschwert (1H),Klingenwaffen,false,false,2,1,H,1,INF,0,1.5,25,5,6.9329,1.3866,1.3866,1.3866,0.1445,0.0000,0.0555,false,Kurzschwert
+langschwert-2h,Langschwert (2H),Klingenwaffen,false,false,3,0,H,1,INF,0,1.5,25,5,8.9705,1.7941,1.7941,1.7941,0.3633,0.0039,0.0718,false,Großhammer
+grossschwert,Großschwert,Klingenwaffen,false,false,3,1,H,1,INF,0,2,35,5,9.9230,1.9846,1.9846,1.9846,0.6367,0.0039,0.0567,false,Großhammer
+kolben,Kolben,Schlagwaffen,false,false,1,3,W,1,INF,0,1.5,1,3,3.6400,1.2133,1.2133,1.2133,0.0001,0.0000,1.2133,true,
+beil,Beil,Schlagwaffen,false,false,1,3,H,1,INF,0,1,3.5,3,3.6400,1.2133,1.2133,1.2133,0.0001,0.0000,0.3467,false,Kolben
+streithammer-2h,Streithammer (2H),Schlagwaffen,false,false,2,3,W,1,INF,0,2,6,5,8.8380,1.7676,1.7676,1.7676,0.3633,0.0000,0.2946,true,
+axt-2h,Axt (2H),Schlagwaffen,false,false,2,3,H,1,INF,0,2.5,7.5,5,8.8380,1.7676,1.7676,1.7676,0.3633,0.0000,0.2357,true,
+grosshammer,Großhammer,Schlagwaffen,false,false,2,4,W,1,INF,0,5,12.5,4,7.9225,1.9806,1.9806,1.9806,0.4059,0.0000,0.1585,true,
+streitaxt,Streitaxt,Schlagwaffen,false,false,2,4,H,1,INF,0,3,12.5,4,7.9225,1.9806,1.9806,1.9806,0.4059,0.0000,0.1585,true,
+leichter-speer,Leichter Speer,Stangenwaffen,false,false,2,0,S,1,INF,0,1,3,5,5.9803,1.1961,1.1961,1.1961,0.1445,0.0000,0.3987,false,Messer
+speer-2h,Speer (2H),Stangenwaffen,false,false,2,2,S,2,INF,0,2,4.5,5,7.8854,1.5771,1.5771,1.5771,0.3633,0.0000,0.3505,true,
+stabaxt,Stabaxt,Stangenwaffen,false,false,2,2,"S,H",2,INF,0,3,20,5,7.8854,1.5771,1.5771,1.5771,0.3633,0.0000,0.0789,false,Speer (2H)
+kampfstab,Kampfstab,Stangenwaffen,false,false,2,1,W,2,INF,0,1,2.5,5,6.9329,1.3866,1.3866,1.3866,0.1445,0.0000,0.5546,true,
+flegel,Flegel,Spezialwaffen,false,false,2,3,W,1,INF,0,3,20,5,8.8380,1.7676,1.7676,1.7676,0.3633,0.0000,0.0884,false,Streithammer (2H)
+peitsche,Peitsche,Spezialwaffen,false,false,3,-2,H,2,INF,0,1,10,5,4.4048,0.8810,0.8810,0.8810,0.1445,0.0000,0.0881,false,Speer (2H)
+taschenpistole,Taschenpistole,Kurzwaffen,true,false,2,0,S,5,5,1,0.5,7.5,5,5.9803,1.1961,1.1501,1.3189,0.1445,0.0000,0.1533,true,
+leichte-pistole,Leichte Pistole,Kurzwaffen,true,false,2,1,S,10,10,2,1,20,5,6.9329,1.3866,1.3332,1.4807,0.1445,0.0000,0.0667,false,Einzelschussgewehr
+schwere-pistole,Schwere Pistole,Kurzwaffen,true,false,3,0,S,10,5,2,1,25,5,8.9705,1.7941,1.6612,1.6612,0.3633,0.0039,0.0664,true,
+handkanone,Handkanone,Kurzwaffen,true,false,3,2,S,15,1,2,1.5,40,5,10.8756,2.1751,1.5537,1.5537,0.6367,0.0352,0.0388,false,Repetiergewehr
+abgesaegte-flinte,Abgesägte Schrotflinte,Kurzwaffen,true,false,2,3,S,5,2,2,1,12.5,5,8.8380,1.7676,1.4730,1.4730,0.3633,0.0000,0.1178,true,
+kompakte-mp,*Kompakte MP,Kurzwaffen,true,true,2,0,S,10,15,2,1.5,50,5,5.9803,1.1961,1.1650,1.3978,0.1445,0.0000,0.0233,false,Leichte Pistole
+repetiergewehr,Repetiergewehr,Gewehre,true,false,3,2,S,40,5,3,4,35,5,10.8756,2.1751,1.9421,1.9421,0.6367,0.0352,0.0555,true,
+automatikgewehr,Automatikgewehr,Gewehre,true,false,2,3,S,30,10,3,5,60,5,8.8380,1.7676,1.6675,1.6675,0.3633,0.0000,0.0278,false,Repetiergewehr
+einzelschussgewehr,Einzelschussgewehr,Gewehre,true,false,3,3,S,40,1,3,3,20,5,11.8281,2.3656,1.4785,1.4785,0.6367,0.0352,0.0739,true,
+elementargewehr,Elementargewehr,Gewehre,true,true,3,0,Elementar,40,6,3,7.5,170,5,8.9705,1.7941,1.6310,1.6310,0.3633,0.0039,0.0096,false,Repetiergewehr
+kampfgewehr,*Kampfgewehr,Gewehre,true,true,3,2,S,30,10,3,5,95,5,10.8756,2.1751,2.0520,2.1249,0.6367,0.0352,0.0216,true,
+panzerbuechse,*Panzerbüchse,Gewehre,true,true,4,2,S,30,3,4,20,250,5,13.8657,2.7731,2.1893,2.1893,0.8540,0.1445,0.0088,true,
+doppellaufflinte,Doppellaufflinte (Laufg.),Schrotflinten,true,false,2,3,S,20,2,3,3,15,5,8.8380,1.7676,1.3597,1.3597,0.3633,0.0000,0.0906,false,Langbogen
+schrotflinte-slug,Schrotflinte (Laufg.),Schrotflinten,true,false,2,3,S,20,4,3,4,30,5,8.8380,1.7676,1.5370,1.5370,0.3633,0.0000,0.0512,true,
+schrotflinte-schrot,Schrotflinte (Schrot),Schrotflinten,true,false,3,3,S,20,4,3,4,30,5,8.6748,1.7350,1.5087,1.5087,0.3633,0.0039,0.0503,false,Schrotflinte (Laufg.)
+automatikflinte,*Automatikflinte,Schrotflinten,true,true,2,3,S,15,5,3,5,75,5,8.8380,1.7676,1.5782,1.5782,0.3633,0.0000,0.0210,false,Repetiergewehr
+l-mp,*L. Maschinenpistole,Maschinenpistolen,true,true,2,0,S,15,30,3,4,60,5,5.9803,1.1961,1.1726,1.6308,0.1445,0.0000,0.0195,false,Handkanone
+s-mp,*S. Maschinenpistole,Maschinenpistolen,true,true,2,1,S,20,45,3,4,90,5,6.9329,1.3866,1.3683,1.9396,0.1445,0.0000,0.0152,false,Repetiergewehr
+maschinenkarabiner,*Maschinenkarabiner,Maschinenpistolen,true,true,3,0,S,25,30,3,5,130,5,8.9705,1.7941,1.7589,2.4461,0.3633,0.0039,0.0135,false,Repetiergewehr
+l-mg,*L. Maschinengewehr,Maschinengewehre,true,true,3,0,S,20,50,4,10,200,5,8.9705,1.7941,1.7658,2.5451,0.3633,0.0039,0.0088,false,Repetiergewehr
+m-mg,*M. Maschinengewehr,Maschinengewehre,true,true,3,2,S,30,100,4,15,250,5,10.8756,2.1751,2.1579,3.4535,0.6367,0.0352,0.0086,false,*Panzerbüchse
+kurzbogen,Kurzbogen,Bögen,true,false,1,2,S,15,INF,0,2,10,4,3.9613,0.9903,0.9903,0.9903,0.0000,0.0000,0.0990,true,
+langbogen,Langbogen,Bögen,true,false,2,1,S,20,INF,0,3,15,5,6.9329,1.3866,1.3866,1.3866,0.1445,0.0000,0.0924,true,
+handarmbrust,Handarmbrust,Armbrüste,true,false,2,0,S,10,1,2,1,8,5,5.9803,1.1961,0.8543,0.8543,0.1445,0.0000,0.1068,true,
+armbrust,Armbrust,Armbrüste,true,false,2,1,S,15,1,3,3,18,5,6.9329,1.3866,0.8666,0.8666,0.1445,0.0000,0.0481,false,Doppellaufflinte (Laufg.)
+schw-armbrust,Schw. Armbrust,Armbrüste,true,false,3,1,S,20,1,3,5,26,5,9.9230,1.9846,1.2404,1.2404,0.6367,0.0039,0.0477,false,Einzelschussgewehr
